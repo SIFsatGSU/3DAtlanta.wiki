@@ -1,7 +1,7 @@
 # Working with Unity
 ## What???
-What did I even mean by "working with Unity"?
-Well, this page is meant to be about pretty much everything about the game engine we are using to create the 3D Atlanta project. Our game engine of choice is Unity, a widely used game engine for people ranging from indie game makers to professional gaming companies. This is not meant to be a complete article but rather something that we will update over time.
+What did I even mean by "working with Unity"? <br/>
+Well, this page is meant to be pretty much everything about the game engine we are using to create the 3D Atlanta project. Our game engine of choice is Unity, a widely used game engine for people ranging from indie game makers to professional gaming companies. This is not meant to be a complete article but rather something that we will update over time.
 ## What is Unity?
 "Unity is a flexible and powerful development platform for creating multiplatform 3D and 2D games and interactive experiences. It's a complete ecosystem for anyone who aims to build a business on creating high-end content and connecting to their most loyal and enthusiastic players and customers." - Unity website
 As stated, Unity is a very powerful game development platform that incorporate a good amount of technologies in its core. Game maker can create games for pretty much all popular platforms such as computer, console, mobile devices. Unity is also starting to support the future gaming technology: Virtual Reality. With the soon-coming Oculus Rift headgear, Unity already has its control built right in. All you need to do is tweak a few settings and the rest is just plug-and-play. That is also the reason why we choose Unity. (Yes the project is going to be VR compatible!)

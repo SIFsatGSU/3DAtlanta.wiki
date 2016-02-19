@@ -9,4 +9,6 @@ As stated, Unity is a very powerful game development platform that incorporate a
 If you are new to Unity, don't panic. Unity is designed to be very intuitive and easy to learn. Also, with its popularity, there are tons and tons of free tutorial you can find online. They can answer about every question that you may have in the process. All you need is some very basic understanding of 3D world, some programming skill will be nice, and a brain full of creativity.
 ## Wait so you're telling me to go learn it by myself?
 Well yes and no...
-As you can see, this sort of thing best learned by yourself because it requires some conceptual understanding. But that doesn't mean we're going to leave you on your own. We will be posting links with little summaries to guide you and get you on your feet.
+As you can see, this sort of thing best learned by yourself because it requires some conceptual understanding. But that doesn't mean we're going to leave you on your own. We will be posting links with little summaries to guide you and get you on your feet. Without further ado, here we go!
+
+# Hello World!

@@ -13,5 +13,5 @@ As you can see, this sort of thing best learned by yourself because it requires 
 
 # Hello World!
 ## Getting started
-What can be better than learning by doing? Right? So in this first tutorial video, you will learn how to create a very simple game where the goal is to roll a ball on a bounded table to collect the special objects in order to win. This first video will show you how to set up the game scene, add some color and lighting to it.
+What can be better than learning by doing? Right? So in this first tutorial video, you will learn how to create a very simple game where the goal is to roll a ball on a bounded table to collect the special objects in order to win. This first video will show you how to set up the game scene, add some color and lighting to it. <br/>
 [![Roll A Ball Set Up](https://img.youtube.com/vi/W_fAidYRGzs/0.jpg)](http://www.youtube.com/watch?v=W_fAidYRGzs)

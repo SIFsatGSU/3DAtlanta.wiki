@@ -23,18 +23,18 @@ Create a camera to observe the animation (if not already available). If you hit 
 Click on the animation name (typically on orange background) and change the Speed to 0.06 on the right.<br/>
 Now when you hit play, the animation will happen more slowly.<br/>
 But there is still one tiny problem. The back side of the cube is pitch black (same problem as mentioned above). We need to change the ambient light also but there isn't a way to animate the ambient light intensity. There is a simple work around, though. All you need to do is create a script for the light. To do this, select the directional light and click on "Add Component" on the inspector window. Type in "script" and click on "New Script". Name it whatever you please. Use C Sharp as the language (my personal preference really...). You can copy and paste this part in.<br/>
-`using UnityEngine;`
-`using System.Collections;`
-``
-`public class script : MonoBehaviour {`
-`    private Light sunlight;`
-`	// Use this for initialization`
-`	void Start () {`
-`        sunlight = GetComponent<Light>();`
-`	}`
-``
-`	// Update is called once per frame`
-`	void Update () {`
-`        RenderSettings.ambientIntensity = sunlight.intensity * 1f;`
-`	}`
-`}`
+`using UnityEngine;
+`using System.Collections;
+`
+`public class script : MonoBehaviour {
+`    private Light sunlight;
+`	// Use this for initialization
+`	void Start () {
+`        sunlight = GetComponent<Light>();
+`	}
+`
+`	// Update is called once per frame
+`	void Update () {
+`        RenderSettings.ambientIntensity = sunlight.intensity * 1f;
+`	}
+`}

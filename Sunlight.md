@@ -26,15 +26,15 @@ But there is still one tiny problem. The back side of the cube is pitch black (s
 using UnityEngine;
 using System.Collections;
 
-public class script : MonoBehaviour {
-    private Light sunlight;
-	// Use this for initialization
-	void Start () {
-        sunlight = GetComponent<Light>();
-	}
+`public class script : MonoBehaviour {`
+`    private Light sunlight;`
+`	// Use this for initialization`
+`	void Start () {`
+`        sunlight = GetComponent<Light>();`
+`	}`
 	
-	// Update is called once per frame
-	void Update () {
-        RenderSettings.ambientIntensity = sunlight.intensity * 1f;
-	}
-}
+`	// Update is called once per frame`
+`	void Update () {`
+`        RenderSettings.ambientIntensity = sunlight.intensity * 1f;`
+`	}`
+`}`

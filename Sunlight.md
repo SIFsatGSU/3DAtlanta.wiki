@@ -36,7 +36,9 @@ public class script : MonoBehaviour {
 
 	// Update is called once per frame
 	void Update () {
-        RenderSettings.ambientIntensity = sunlight.intensity * 1f;
+        RenderSettings.ambientIntensity = sunlight.intensity * 1.5f;
 	}
 }
 ```
+What the script does is it set the ambient light intensity to be 1.5 times the intensity of the sunlight at every frame so it the dark areas will also be lit when the light is not shine at them. If the effect is not prominent, go to the ambient light setting window (mentioned above) and change the Ambient Source to "Gradient". Set the Sky Color to a bright sky blue color, the Equator Color to a medium bright color, and the Ground Color to black. Now the effect will show more clearly.<br./>
+Well this is the end of it, have fun with the new effect. In the 3D Atlanta project, it was a bit more complicated. We used a script to manipulate the time of the animator. 

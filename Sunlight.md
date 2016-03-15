@@ -36,11 +36,26 @@ We will need to animate 3 properties of the light: Rotation, Intensity, and Colo
 Click on "Add Property" and go to "Transform" then hit the plus sign for rotation. Do the same for Light -> Intensity and Color.<br/>
 ![Directional Light](https://raw.githubusercontent.com/wiki/SIFsatGSU/3DAtlanta/sunlight-add-properties.png)
 <br/>
-Now on the ruler looking thingy on top, click on "0:1" to move the time to that position. Then change the X rotation to 90, intensity to 1, and color to light yellow (almost white). You will see whatever you change will glow red (if they don't then you're not in recording mode for the keyframes. In this case, simply click on the button with the red dot at the top left corner).<br/>
+Now on the ruler looking thingy on top, click on "0:1" to move the time to that position.<br/>
+![Directional Light](https://raw.githubusercontent.com/wiki/SIFsatGSU/3DAtlanta/sunlight-ruler.png)
+<br/>
+Then change the X rotation to 90, intensity to 1, and color to light yellow (almost white). You will see whatever you change will glow red (if they don't then you're not in recording mode for the keyframes. In this case, simply click on the button with the red dot at the top left corner).<br/>
+![Directional Light](https://raw.githubusercontent.com/wiki/SIFsatGSU/3DAtlanta/sunlight-keyframe-2.png)
+<br/>
 Move the time cursor to "0:2" and change the X rotation to 180, intensity to 0, and color to redish orange.<br/>
+![Directional Light](https://raw.githubusercontent.com/wiki/SIFsatGSU/3DAtlanta/sunlight-keyframe-3.png)
+<br/>
 Then move the cursor to the end and set the X rotation to 360, intensity to 0 (if not already), and leave the Color whatever it wants to be because it won't matter anyways.<br/>
+![Directional Light](https://raw.githubusercontent.com/wiki/SIFsatGSU/3DAtlanta/sunlight-keyframe-4.png)
+<br/>
 Create a camera to observe the animation (if not already available). If you hit play at this point, you will see that the animation is working but it's very fast. To adjust the speed, look at the asset, there will be 2 new elements added to the asset. One of them is the animation itself and the other one is the controller. Double click the controller.<br/>
+![Directional Light](https://raw.githubusercontent.com/wiki/SIFsatGSU/3DAtlanta/sunlight-controller.png)
+<br/>
 Click on the animation name (typically on orange background) and change the Speed to 0.06 on the right.<br/>
+![Directional Light](https://raw.githubusercontent.com/wiki/SIFsatGSU/3DAtlanta/sunlight-animation-name.png)
+<br/>
+![Directional Light](https://raw.githubusercontent.com/wiki/SIFsatGSU/3DAtlanta/sunlight-animation-speed.png)
+<br/>
 Now when you hit play, the animation will happen more slowly.<br/>
 But there is still one tiny problem. The back side of the cube is pitch black (same problem as mentioned above). We need to change the ambient light also but there isn't a way to animate the ambient light intensity. There is a simple work around, though. All you need to do is create a script for the light. To do this, select the directional light and click on "Add Component" on the inspector window. Type in "script" and click on "New Script". Name it whatever you please. Use C Sharp as the language (my personal preference really...). You can copy and paste this part in.<br/>
 ```
@@ -60,6 +75,8 @@ public class script : MonoBehaviour {
 	}
 }
 ```
-What the script does is it set the ambient light intensity to be 1.5 times the intensity of the sunlight at every frame so it the dark areas will also be lit when the light is not shine at them. If the effect is not prominent, go to the ambient light setting window (mentioned above) and change the Ambient Source to "Gradient". Set the Sky Color to a bright sky blue color, the Equator Color to a medium bright color, and the Ground Color to black.<br./>
+What the script does is it set the ambient light intensity to be 1.5 times the intensity of the sunlight at every frame so it the dark areas will also be lit when the light is not shine at them. If the effect is not prominent, go to the ambient light setting window (mentioned above) and change the Ambient Source to "Gradient". Set the Sky Color to a bright color, the Equator Color to a medium bright color, and the Ground Color to black.<br./>
+![Directional Light](https://raw.githubusercontent.com/wiki/SIFsatGSU/3DAtlanta/sunlight-ambient-gradient.png)
+<br/>
 Now the effect will show more clearly.<br/>
 Well this is the end of it, have fun with the new effect. In the 3D Atlanta project, it was a bit more complicated. We used a script to manipulate the time position of the animator so that we could control the time of the day.

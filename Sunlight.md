@@ -10,16 +10,32 @@ In Unity, we implement sunlight by using directional light. To create directiona
 ![Directional Light](https://raw.githubusercontent.com/wiki/SIFsatGSU/3DAtlanta/sunlight-directional-light.png)
 <br/>
 Now if you use the default scene, you will already have a directional light on the scene. But if you delete it, everything will still seem to be lit evenly. The reason for that is because there is something called ambient light present on the scene. Ambient light is a different type of light used in the 3D world which lights everything up by a specific amount no matter where or what direction the surface faces. Think of it as the base illumination for all objects. To adjust the ambient light, we can go to Window -> Lighting. <br/>
-Turn the ambient intensity to 0 so we can start experimenting with sunlight. We will combine sunlight with ambient light later to create some realistic lighting effects. So we can go ahead and set up a rather simple setup in Unity with a plane and a cube on it to start our experiment.<br/> 
+![Directional Light](https://raw.githubusercontent.com/wiki/SIFsatGSU/3DAtlanta/sunlight-lighting.png)
+<br/>
+![Directional Light](https://raw.githubusercontent.com/wiki/SIFsatGSU/3DAtlanta/sunlight-ambient-0.png)
+<br/>
+Turn the ambient intensity to 0 so we can start experimenting with sunlight. We will combine sunlight with ambient light later to create some realistic lighting effects. So we can go ahead and set up a rather simple setup in Unity with a plane and a cube on it to start our experiment.<br/>
+![Directional Light](https://raw.githubusercontent.com/wiki/SIFsatGSU/3DAtlanta/sunlight-setup.png)
+<br/>
 Notice when you create a directional light, if you look up at the sky, you'll see the sun where the tail of the directional light points. By default, if you have a skybox, Unity will use the first directional light to calculate where the sun is. It also changes the color of the sky when the sun rises and sets. Try setting all the rotations of the directional light on the inspector on the right to 0, the sky will be darker. Try changing the X angle of the rotation by click on the "X" label and drag the mouse left or right to see the animation of the sky.<br/>
+![Directional Light](https://raw.githubusercontent.com/wiki/SIFsatGSU/3DAtlanta/sunlight-rotation.png)
+<br/>
 When rotating the light around, you'll notice that the objects on the scene do not have any shadows. As mentioned above, shadows have to be added to the scene. To enable shadow, select the directional light and select either "Hard Shadows" or "Soft Shadows" for the "Shadow Type". You'll see that the objects will cast some shadows on others. If they don't, make sure you turn on "Cast Shadows" and "Receive Shadows" for each objects.<br/>
+![Directional Light](https://raw.githubusercontent.com/wiki/SIFsatGSU/3DAtlanta/sunlight-shadows.png)
+<br/>
 If you pay close attention to the object being lit, the sides that face away from the sunlight will not receive any light whatsoever and will be pitch black. This effect is sometimes undesirable. To fix this, we can change the ambient light setting by going to the same menu where we turned down the ambient light. Remember that the ambient light will be added to any illumination so it might make the lighting on the objects look completely washed out. In that case you'll have to balance the ambient intensity with the sunlight intensity.<br/>
 At this point, if you plan on making your scene with one specific time of the day then this is it. You don't need to read further. But if you want to animate your sunlight then you can cary on reading.<br/>
 ### Animating Sunlight
 For this, we can use the built in animator to animate the sunlight direction, intensity, color to create a realistic daytime transition.<br/>
 Select the directional light and go to Window -> Animation and hit Create on the right hand side. Save the file however you want. This will create a keyframe animation for the sunlight. For this animation, we only need 4 different stages so we only need 4 samples. Set Samples to 4.<br/>
+![Directional Light](https://raw.githubusercontent.com/wiki/SIFsatGSU/3DAtlanta/sunlight-samples.png)
+<br/>
 We will need to animate 3 properties of the light: Rotation, Intensity, and Color. To start out, set all rotations (X, Y, and Z) of the light to 0, set its intensity to 0 also and the color to orangish yellow (your choice).<br/>
+![Directional Light](https://raw.githubusercontent.com/wiki/SIFsatGSU/3DAtlanta/sunlight-keyframe-1.png)
+<br/>
 Click on "Add Property" and go to "Transform" then hit the plus sign for rotation. Do the same for Light -> Intensity and Color.<br/>
+![Directional Light](https://raw.githubusercontent.com/wiki/SIFsatGSU/3DAtlanta/sunlight-add-properties.png)
+<br/>
 Now on the ruler looking thingy on top, click on "0:1" to move the time to that position. Then change the X rotation to 90, intensity to 1, and color to light yellow (almost white). You will see whatever you change will glow red (if they don't then you're not in recording mode for the keyframes. In this case, simply click on the button with the red dot at the top left corner).<br/>
 Move the time cursor to "0:2" and change the X rotation to 180, intensity to 0, and color to redish orange.<br/>
 Then move the cursor to the end and set the X rotation to 360, intensity to 0 (if not already), and leave the Color whatever it wants to be because it won't matter anyways.<br/>

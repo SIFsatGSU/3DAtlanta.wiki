@@ -39,7 +39,7 @@ Click on "Add Property" and go to "Transform" then hit the plus sign for rotatio
 Now on the ruler looking thingy on top, click on "0:1" to move the time to that position.<br/>
 ![Directional Light](https://raw.githubusercontent.com/wiki/SIFsatGSU/3DAtlanta/sunlight-ruler.png)
 <br/>
-Then change the X rotation to 90, intensity to 1, and color to light yellow (almost white). You will see whatever you change will glow red (if they don't then you're not in recording mode for the keyframes. In this case, simply click on the button with the red dot at the top left corner).<br/>
+Then change the X rotation to 90, intensity to 1, and color to light yellow (almost white). You will see whatever you change will glow red (if they don't then you're not in recording mode for the keyframes. In this case, simply click on the button with the red dot at the top left corner of the animation window).<br/>
 ![Directional Light](https://raw.githubusercontent.com/wiki/SIFsatGSU/3DAtlanta/sunlight-keyframe-2.png)
 <br/>
 Move the time cursor to "0:2" and change the X rotation to 180, intensity to 0, and color to redish orange.<br/>

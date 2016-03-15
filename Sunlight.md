@@ -25,7 +25,7 @@ Now when you hit play, the animation will happen more slowly.<br/>
 But there is still one tiny problem. The back side of the cube is pitch black (same problem as mentioned above). We need to change the ambient light also but there isn't a way to animate the ambient light intensity. There is a simple work around, though. All you need to do is create a script for the light. To do this, select the directional light and click on "Add Component" on the inspector window. Type in "script" and click on "New Script". Name it whatever you please. Use C Sharp as the language (my personal preference really...). You can copy and paste this part in.<br/>
 using UnityEngine;
 using System.Collections;
-
+`
 public class script : MonoBehaviour {
     private Light sunlight;
 	// Use this for initialization
@@ -38,3 +38,4 @@ public class script : MonoBehaviour {
         RenderSettings.ambientIntensity = sunlight.intensity * 1f;
 	}
 }
+`

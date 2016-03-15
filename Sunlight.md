@@ -75,7 +75,7 @@ public class script : MonoBehaviour {
 	}
 }
 ```
-What the script does is it set the ambient light intensity to be 1.5 times the intensity of the sunlight at every frame so it the dark areas will also be lit when the light is not shine at them. If the effect is not prominent, go to the ambient light setting window (mentioned above) and change the Ambient Source to "Gradient". Set the Sky Color to a bright color, the Equator Color to a medium bright color, and the Ground Color to black.<br/>
+What the script does is it set the ambient light intensity to be 1.5 times the intensity of the sunlight at every frame so the dark areas will also be lit when the light is not shine at them. If the effect is not prominent, go to the ambient light setting window (mentioned above) and change the Ambient Source to "Gradient". Set the Sky Color to a bright color, the Equator Color to a medium bright color, and the Ground Color to black.<br/>
 ![Directional Light](https://raw.githubusercontent.com/wiki/SIFsatGSU/3DAtlanta/sunlight-ambient-gradient.png)
 <br/>
 Now the effect will show more clearly.<br/>

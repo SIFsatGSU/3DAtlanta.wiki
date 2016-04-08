@@ -4,7 +4,7 @@
 This document shows the change of workflows throughout the 3D Atlanta Project. Viewing the project workflow as it changes from time to time allows us to see what worked and what didn't. 
 
 
-## Until 3/9/16
+### Until 3/9/16
 **CityEngine> Blender> Unity**
 
 The workflow branches like this:

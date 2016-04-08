@@ -1,6 +1,4 @@
 
-# Change of Workflows 
-
 This document shows the change of workflows throughout the 3D Atlanta Project. Viewing the project workflow as it changes from time to time allows us to see what worked and what didn't. 
 
 

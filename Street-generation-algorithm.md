@@ -5,4 +5,5 @@ The idea of the algorithm is very simple. It takes network model of the street (
 We will create a simple street plane out of an edge on the skeleton first to catch the idea. The curb and sidewalk is just doing the same thing 2 more times.<br/>
 ### Step 1:
 We will create what I call a vertex-to-vertex map. First, we prepare all the vertices to create the plane with (a 3D model consists of a set of vertices and a set of faces), then we put into a map (table) which vertices connect which edge. We also need to keep track of which side the vertex is on (right or left). The left side of vertex A will connect to the right side of vertex B and vice versa. It will be the same if we look at it from B's perspective. The map will contain both the vertices that A uses to connect to B and the vertices that B uses to connect to A.<br/>
-Example:<br/>
+Example: We want to create the mapping from A to B (not B to A yet)<br/>
+![](street-ex-1)

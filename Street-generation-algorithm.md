@@ -1,0 +1,3 @@
+## Why?
+In the 3D Atlanta project, we used a script to generate the street model automatically. The reason for this is that it is faster, more uniformed, and easy to expand on. We used to model the street by hand and that took a lot of tedious work. With the street generation code, we made was able to include a bigger city block than we originally planned. We also need the future SIF members to be able to maintain and add more to the script. For now the script can only create street with one specified width and it is not able to make bridges yet (will be updated in the future).
+## The high level

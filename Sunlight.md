@@ -39,7 +39,7 @@ Click on "Add Property" and go to "Transform" then hit the plus sign for rotatio
 Now on the ruler looking thingy on top, click on "0:1" to move the time to that position.<br/>
 ![Directional Light](https://raw.githubusercontent.com/wiki/SIFsatGSU/3DAtlanta/sunlight-ruler.png)
 <br/>
-Then change the X rotation to 90, intensity to 1, and color to light yellow (almost white). You will see whatever you change will glow red (if they don't then you're not in recording mode for the keyframes. In this case, simply click on the button with the red dot at the top left corner).<br/>
+Then change the X rotation to 90, intensity to 1, and color to light yellow (almost white). You will see whatever you change will glow red (if they don't then you're not in recording mode for the keyframes. In this case, simply click on the button with the red dot at the top left corner of the animation window).<br/>
 ![Directional Light](https://raw.githubusercontent.com/wiki/SIFsatGSU/3DAtlanta/sunlight-keyframe-2.png)
 <br/>
 Move the time cursor to "0:2" and change the X rotation to 180, intensity to 0, and color to redish orange.<br/>
@@ -75,7 +75,7 @@ public class script : MonoBehaviour {
 	}
 }
 ```
-What the script does is it set the ambient light intensity to be 1.5 times the intensity of the sunlight at every frame so it the dark areas will also be lit when the light is not shine at them. If the effect is not prominent, go to the ambient light setting window (mentioned above) and change the Ambient Source to "Gradient". Set the Sky Color to a bright color, the Equator Color to a medium bright color, and the Ground Color to black.<br/>
+What the script does is it set the ambient light intensity to be 1.5 times the intensity of the sunlight at every frame so the dark areas will also be lit when the light is not shining at them. If the effect is not prominent, go to the ambient light setting window (mentioned above) and change the Ambient Source to "Gradient". Set the Sky Color to a bright color, the Equator Color to a medium bright color, and the Ground Color to black.<br/>
 ![Directional Light](https://raw.githubusercontent.com/wiki/SIFsatGSU/3DAtlanta/sunlight-ambient-gradient.png)
 <br/>
 Now the effect will show more clearly.<br/>

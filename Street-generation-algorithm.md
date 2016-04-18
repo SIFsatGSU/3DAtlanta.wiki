@@ -4,6 +4,9 @@ In the 3D Atlanta project, we used a script to generate the street model automat
 The idea of the algorithm is very simple. It takes network model of the street (I call it the skeleton) and create a street model with curbs and side walk, then fill in all the loops (city blocks) with one flat face. <br/>
 We will create a simple street plane out of an edge on the skeleton first to catch the idea. The curb and sidewalk is just doing the same thing 2 more times.<br/>
 ### Step 1:
-We will create what I call a vertex-to-vertex map. First, we prepare all the vertices to create the plane with (a 3D model consists of a set of vertices and a set of faces), then we put into a map (table) which vertices connect which edge. We also need to keep track of which side the vertex is on (right or left). The left side of vertex A will connect to the right side of vertex B and vice versa. It will be the same if we look at it from B's perspective. The map will contain both the vertices that A uses to connect to B and the vertices that B uses to connect to A.<br/>
+We will create what I call a node-to-node map. First, we prepare all the vertices to create the plane with (a 3D model consists of a set of vertices and a set of faces), then we put into a map (table) of which vertices connect which edge. We also need to keep track of which side the vertex is on (right or left). The left side of vertex A will connect to the right side of vertex B and vice versa. It will be the same if we look at it from B's perspective. The map will contain both the vertices that A uses to connect to B and the vertices that B uses to connect to A.<br/>
 Example: We want to create the mapping from A to B (not B to A yet)<br/>
 ![](street-ex-1.png)
+We want to create vertex 0 and 1.
+![](street-ex-2.png)
+With nodes that have one connect, this is quite easy. We find the 2D vector from A to B by subtracting their x and y coordinate. Note that even though we are creating a 3D street, we only deal with their 2 dimensional aspect. The third dimension is mere the elevation of the street.

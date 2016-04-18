@@ -9,4 +9,7 @@ Example: We want to create the mapping from A to B (not B to A yet)<br/>
 ![](street-ex-1.png)<br/>
 We want to create vertex 0 and 1.<br/>
 ![](street-ex-2.png)<br/>
-With nodes that have one connect, this is quite easy. We find the 2D vector from A to B by subtracting their x and y coordinate. Note that even though we are creating a 3D street, we only deal with their 2 dimensional aspect. The third dimension is mere the elevation of the street. We then find the perpendicular vector to vector AB by swapping the x and y of the vector AB and change the sign of x for the left pointing vector, y for the right pointing vector. We will have to normalize the vectors by dividing each of their component by their length. We will then multiply each component to the specified width of the street. The left point will be the 
+With nodes that have one connect, this is quite easy. We find the 2D vector from A to B by subtracting their x and y coordinate. Note that even though we are creating a 3D street, we only deal with their 2 dimensional aspect. The third dimension is mere the elevation of the street. We then find the perpendicular vector to vector AB by swapping the x and y of the vector AB and change the sign of x for the left pointing vector, y for the right pointing vector. We will have to normalize the vectors by dividing each of their component by their length. We will then multiply each component to the specified width of the street. The left point (point 0) will be the offset of A by the left vector.<br/>
+![](street-ex-3.png)<br/>
+![](street-ex-4.png)<br/>
+

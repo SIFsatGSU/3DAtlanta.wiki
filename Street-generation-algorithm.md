@@ -29,9 +29,9 @@ Then to put in the map, we simply loop through the sorted edge and put the edge 
 ### Step 2:
 After we have the map. It's time to bridge the street. To do this, we will loop through each key that we have in the map, and find the corresponding key. I will call the current key this_key and the corresponding key other_key. Pseudo code:<br/>
 for this_key in node_to_node:<br/>
-&nbsp;&nbsp;other_key = (this_key[1], this_key[0])<br/>
-&nbsp;&nbsp;vertex1 = node_to_node[this_key][0] #Left of this node<br/>
-&nbsp;&nbsp;vertex2 = node_to_node[other_key][1] #Right of the other node<br/>
-&nbsp;&nbsp;vertex3 = node_to_node[this_key][1] #Right of this node<br/>
-&nbsp;&nbsp;vertex4 = node_to_node[other_key][0] #Left of the other node<br/>
-&nbsp;&nbsp;create_face(vertex1, vertex2, vertex3, vertex4)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;other_key = (this_key[1], this_key[0])<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;vertex1 = node_to_node[this_key][0] #Left of this node<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;vertex2 = node_to_node[other_key][1] #Right of the other node<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;vertex3 = node_to_node[this_key][1] #Right of this node<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;vertex4 = node_to_node[other_key][0] #Left of the other node<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;create_face(vertex1, vertex2, vertex3, vertex4)<br/>

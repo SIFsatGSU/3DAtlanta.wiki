@@ -35,3 +35,6 @@ for this_key in node_to_node:<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;vertex3 = node_to_node[this_key][1] #Right of this node<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;vertex4 = node_to_node[other_key][0] #Left of the other node<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;create_face(vertex1, vertex2, vertex3, vertex4)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;node_to_node.remove(this_key)
+&nbsp;&nbsp;&nbsp;&nbsp;node_to_node.remove(other_key)
+At this point, we are done. But this is because we don't have sidewalks yet. In order to do the sidewalk, it's quite simple. For each vertex we add in, we will have to add another vertex that is elevated by the curb's height. Then we need to construct another pair of left and right vectors that have the length of the sum of the street's width and the sidewalk's width. There, we will add one more vertex. Then in the step 2, we will also have to bridge up the side walk. The algorithm I used also remembers the vertical edges (the ones from the street up to the elevated curb) and apply the bevel modification in later (A built-in tool in blender).

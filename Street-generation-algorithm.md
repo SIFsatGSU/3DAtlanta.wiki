@@ -25,4 +25,13 @@ That is m_1 * x + b_1 = m_2 * x + b_2<br/>
 Then to find out the y coordinate, we simply plug x into one of the line equation. Note that the result will be the same for both equation.<br/>
 We will then procede to find the intersection between right hand side of AE and the left hand side of AF and so on until we hit AB (the last edge). We should get something like this.<br/>
 ![](street-ex-7.png)<br/>
-Then to put in the map, we simply loop through the sorted edge and put the edge with its corresponding left and right vertex. You can easily figure out the pattern for putting them. Say we loop into AF first, we need to keep a counter. When we are at AF, the counter i is 0. We will put {(A, F): (i + 1, i)}. Note that when the edge is AB, i + 1 is 5 which is out of the range of the vertices that we have. So make sure you mod it with the number of vertices that you added in. The row becomes {(A, F): ((i + 1) % num_of_vertices, i)} (% is the symbol for modulo).
+Then to put in the map, we simply loop through the sorted edge and put the edge with its corresponding left and right vertex. You can easily figure out the pattern for putting them. Say we loop into AF first, we need to keep a counter. When we are at AF, the counter i is 0. We will put {(A, F): (i + 1, i)}. Note that when the edge is AB, i + 1 is 5 which is out of the range of the vertices that we have. So make sure you mod it with the number of vertices that you added in. The row becomes {(A, F): ((i + 1) % num_of_vertices, i)} (% is the symbol for modulo).<br/>
+### Step 2:
+After we have the map. It's time to bridge the street. To do this, we will loop through each key that we have in the map, and find the corresponding key. I will call the current key this_key and the corresponding key other_key. Pseudo code:<br/>
+for this_key in node_to_node:<br/>
+ other_key = (this_key[1], this_key[0])<br/>
+ vertex1 = node_to_node[this_key][0] #Left of this node<br/>
+ vertex2 = node_to_node[other_key][1] #Right of the other node<br/>
+ vertex3 = node_to_node[this_key][1] #Right of this node<br/>
+ vertex4 = node_to_node[other_key][0] #Left of the other node<br/>
+ create_face(vertex1, vertex2, vertex3, vertex4)<br/>

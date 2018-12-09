@@ -1,6 +1,6 @@
 *"Git is a free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency.'*
 
-![Git Logo](https://i.imgur.com/8QiNvaC.png){:height="75%" width="75%"}
+![Git Logo](https://i.imgur.com/8QiNvaC.png)
 
 If you're not from a programming background this may be a new concept for you.
 Essentially, [Git](https://git-scm.com/) is a type of version control that tracks your file changes. This is usually applied to projects so you can save files changes, revert back to how your files once were, and determine what is changing in your files.

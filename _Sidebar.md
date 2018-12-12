@@ -12,3 +12,4 @@
 #####  Content Generation
 - [Shapefiles](https://github.com/SIFsatGSU/3DAtlanta/wiki/Shapefiles)
 - [Street Generation algorithm](https://github.com/SIFsatGSU/3DAtlanta/wiki/Street-generation-algorithm)
+- [Cubemaps or HDRIs](https://github.com/SIFsatGSU/3DAtlanta/wiki/Cubemaps-or-HDRIs)

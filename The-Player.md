@@ -67,3 +67,9 @@ The final two scripts on the player include the OVR Controller Check and the OVR
 		}
 
 ```
+
+## Inputs
+- WASD to move on keyboard
+- Esc to pause
+- Right-click in Chronolens area to activate
+- These are all hard-coded in
